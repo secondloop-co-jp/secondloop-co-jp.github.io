@@ -22,4 +22,6 @@ The favicon and Apple touch icon retain the white-background assets from [Second
 
 `assets/copychew-logo.svg` and `assets/copychew-preview.jpg` reuse the official CopyChew [brand icon](https://copychew.secondloopapps.com/assets/brand.svg) and [Japanese introduction video poster](https://copychew.secondloopapps.com/assets/intro-ja-v9.jpg), retrieved on 2026-11-16. The service description follows the current [Japanese product page](https://copychew.secondloopapps.com/ja/).
 
+`assets/hibigu-logo.png` and `assets/hibigu-preview.png` reuse the official HIBIGU [app icon](https://hibigu.com/assets/pwa-icon-180.png) and [brand sharing image](https://hibigu.com/assets/hibigu-share.png) from the production release on 2026-12-25. The preview is brand artwork, not a screenshot. The description follows the [Japanese tool catalog](https://hibigu.com/ja/).
+
 Noto Sans JP is requested from Google Fonts with `display=swap`. Local Japanese system fonts remain available when the font request is blocked. The page does not use analytics or client-side JavaScript.
